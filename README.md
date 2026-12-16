@@ -1,4 +1,4 @@
-# DARAJA — voiced translation of the meanings of the Quran
+# DARAJA — meanings of the Quran, Russian audio
 
-Translation: Al-Muntakhab (Al-Azhar scholars), Russian.
-One MP3 per ayah: SSSAAA.mp3 (surah, ayah). Synthesized voice. Used by https://daraja-app.github.io/
+One MP3 per surah: t/SSS.mp3 (001–114), live voice, mono 22 kHz 32 kbps.
+Used by https://daraja-app.github.io/
